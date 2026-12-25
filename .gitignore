@@ -1,0 +1,5 @@
+*.log
+*.etl
+*.bak
+.DS_Store
+Thumbs.db
